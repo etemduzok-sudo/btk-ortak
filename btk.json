@@ -11,7 +11,9 @@
       "dolma": "20.10.2027"
     }
   ],
-  "durumAdresleri": [],
+  "durumAdresleri": [
+    "https://tacticiq-app.onrender.com/api/btk-durum"
+  ],
   "mac": {
     "ay": "2026-12"
   }
